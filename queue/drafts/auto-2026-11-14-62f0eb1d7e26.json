@@ -1,0 +1,166 @@
+{
+  "id": "auto-2026-11-14-62f0eb1d7e26",
+  "status": "ready",
+  "topic": "Checkout Function cart.deliverableLine inputs now model cost and link to their relevant cart.line",
+  "category": "Shopify Development",
+  "format": "document",
+  "caption": "Shopify Functions update cart.deliverableLine inputs to model cost and link directly to cart lines.\n\nFor Shopify app developers building custom shipping rules or delivery customizations, this update removes a persistent friction point. Previously, correlating delivery items with their underlying cart properties required manual state matching or secondary mapping workarounds inside your extension logic. Now, line-item pricing and parent cart references sit directly in the input schema.\n\nWhen updating your GraphQL query selections for version 11.13, you gain cleaner access to pricing structures without extra query overhead. This simplifies fulfillment logic checking restricted items against specific costs.\n\nKeep in mind that schema changes require verifying existing query selections in your function extensions to prevent runtime mismatches. Alignment with version 11.13 is mandatory.\n\nBuilders should audit their checkout extension queries now to leverage native cost mapping instead of maintaining custom mapping logic.",
+  "source_url": "https://shopify.dev/changelog/checkout-function-cart-deliverableline-inputs-now-model-cost-and-link-to-their-relevant-cart-line",
+  "sources": [
+    "https://shopify.dev/changelog/checkout-function-cart-deliverableline-inputs-now-model-cost-and-link-to-their-relevant-cart-line"
+  ],
+  "created_at": "2026-11-14T12:47:08.186646+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-11-14-62f0eb1d7e26.json",
+  "editorial_review": {
+    "hook_options": [
+      "Checkout deliverableLine inputs now model cost and link to cart.line",
+      "How Shopify functions handle deliverable line costs and cart references",
+      "Streamlining checkout extension queries with direct cart line links"
+    ],
+    "voice_angle": "developer_consequence",
+    "selected_hook": "Checkout deliverableLine inputs now model cost and link to cart.line",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 60,
+    "visual_treatments": []
+  },
+  "document": {
+    "title": "Checkout Function cart.deliverableLine inputs now model cost and link to their relevant cart.line",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Checkout Function cart.deliverableLine inputs now model cost and link to their relevant cart.line",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Shopify Functions 11.13",
+          "title": "Checkout deliverableLine inputs now model cost and link to cart.line",
+          "subtitle": "Streamlining delivery logic for Shopify extension developers.",
+          "source": "Shopify Developer Changelog"
+        },
+        {
+          "type": "cards",
+          "eyebrow": "Core Capabilities",
+          "title": "Direct cost modeling and cart line links remove old mapping friction",
+          "cards": [
+            [
+              1,
+              "Cost Modeling",
+              "Deliverable lines now explicitly include cost attributes directly under delivery-related cart line inputs in checkout extension logic."
+            ],
+            [
+              2,
+              "Cart Line Links",
+              "Functions get a direct relational mapping link connecting deliverableLine objects back to the parent associated cart line."
+            ],
+            [
+              3,
+              "Query Reduction",
+              "Eliminates complex manual state matching or secondary mapping workarounds when building custom checkout delivery calculations."
+            ]
+          ]
+        },
+        {
+          "type": "before_after",
+          "eyebrow": "Architecture Shift",
+          "title": "Moving from manual state matching to native relational payload structures",
+          "left": {
+            "label": "Previous Approach",
+            "title": "Manual Mapping",
+            "items": [
+              "Complex manual state matching required",
+              "Secondary mapping workarounds for pricing",
+              "Higher query overhead in extensions"
+            ]
+          },
+          "right": {
+            "label": "Current Approach",
+            "title": "Native Schema",
+            "items": [
+              "Direct link to relevant cart.line",
+              "Explicit item cost modeling",
+              "Streamlined delivery calculations"
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "eyebrow": "Developer Impact",
+          "title": "Refining custom logic for fulfillment and localized restrictions",
+          "cards": [
+            [
+              1,
+              "Shipping Rules",
+              "Build advanced checkout logic for customized shipping rates depending simultaneously on cart item properties and line costs."
+            ],
+            [
+              2,
+              "Restricted Items",
+              "Evaluate delivery restrictions more efficiently by accessing pricing and parent line references in a single payload."
+            ],
+            [
+              3,
+              "Fulfillment Logic",
+              "Simplify localized fulfillment rules without needing auxiliary data structures inside your function runtime."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "eyebrow": "Implementation",
+          "title": "Steps for adopting the updated deliverableLine input schema",
+          "events": [
+            [
+              1,
+              "Verify Version",
+              "Ensure your function implementation and runtime match version 11.13 to prevent payload mismatch errors."
+            ],
+            [
+              2,
+              "Update Queries",
+              "Review GraphQL query selections within your function extensions to capture new cost and cart.line references cleanly."
+            ],
+            [
+              3,
+              "Refactor Logic",
+              "Remove legacy manual mapping workarounds and test custom delivery calculations using native attributes."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Caveats & Takeaway",
+          "title": "Audit function queries to leverage native schema updates safely",
+          "subtitle": "Are you ready to remove legacy mapping code from your checkout extensions?",
+          "source": "shopify.dev/changelog"
+        }
+      ],
+      "art_direction": "gradient",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-3",
+      "creative_profile": {
+        "typography": "contrast",
+        "motif": "orbs",
+        "compositions": [
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail"
+        ],
+        "edition": 710,
+        "layout_family": "technical",
+        "palette_family": "navy-coral"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 60,
+  "source_published_at": "2026-11-13T17:00:00+00:00"
+}
