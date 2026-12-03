@@ -1,0 +1,171 @@
+{
+  "id": "auto-2026-12-03-b4fc0100c87f",
+  "status": "ready",
+  "topic": "Access app logs in Shopify CLI",
+  "category": "Shopify Development",
+  "format": "document",
+  "caption": "Shopify CLI 5.2 introduces a historical log query command for local debugging workflows.\n\nDebugging backend requests usually requires switching between the terminal and the browser dashboard. The new `shopify app logs` command pulls recent historical records directly into your terminal environment without requiring code modifications or custom instrumentation.\n\nKey capabilities include filtering by specific types like webhooks, GraphQL, or UI extensions, fetching up to seven days of historical data, and formatting outputs as JSON for external tooling. However, CI automation tokens are not supported yet, and the command focuses on historical lookups rather than live stream debugging.\n\nFor frontend and full-stack developers, this means updating local tooling to CLI version 5.2 and incorporating the `--json` flag into local diagnostic scripts rather than relying solely on browser dashboards.\n\n#ShopifyCLI #DeveloperExperience",
+  "source_url": "https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs",
+  "sources": [
+    "https://shopify.dev/changelog/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs"
+  ],
+  "created_at": "2026-12-03T05:59:40.974876+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-03-b4fc0100c87f.json",
+  "editorial_review": {
+    "hook_options": [
+      "Query app logs directly from your terminal",
+      "Access historical app logs via Shopify CLI",
+      "Streamline local debugging with CLI log queries"
+    ],
+    "voice_angle": "frontend_impact",
+    "selected_hook": "Query app logs directly from your terminal",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 63,
+    "visual_treatments": []
+  },
+  "document": {
+    "title": "Access app logs in Shopify CLI",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Access app logs in Shopify CLI",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Shopify CLI 5.2",
+          "title": "Query app logs directly from your terminal",
+          "subtitle": "Access historical diagnostic data without leaving your command line environment.",
+          "body": "A practical addition to the Shopify CLI that streamlines local debugging workflows for application development."
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Command Capabilities",
+          "title": "Built-in filtering and historical data access",
+          "body": "Inspect application behavior using granular query parameters and structured output formats.",
+          "features": [
+            [
+              "01",
+              "Default Query Window",
+              "Returns up to 20 historical log records from the past hour across all registered application log types."
+            ],
+            [
+              "02",
+              "Granular Filtering",
+              "Filter records by specific log types, store identifiers, HTTP status codes, and GraphQL operation names."
+            ],
+            [
+              "03",
+              "Machine-Readable JSON",
+              "Output full diagnostic records in JSON format to support custom scripts and automated developer tooling."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Workflow Shift",
+          "title": "Historical queries versus live streaming behavior",
+          "body": "Understanding the functional boundary between the new CLI command and existing development servers.",
+          "left": {
+            "label": "CLI 5.2 Logs Command",
+            "title": "Historical Analysis",
+            "items": [
+              "Queries past records up to 7 days",
+              "Exits after returning requested data",
+              "Requires user account authentication"
+            ]
+          },
+          "right": {
+            "label": "App Dev Command",
+            "title": "Live Streaming",
+            "items": [
+              "Streams active Shopify Function runs",
+              "Maintains an open terminal process",
+              "Runs continuously during active coding"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Practical Limits",
+          "title": "Authentication requirements and environment constraints",
+          "body": "Important operational boundaries to consider when integrating this command into team workflows.",
+          "features": [
+            [
+              "01",
+              "User Authentication",
+              "The command strictly requires logging in to the Shopify CLI using a valid user account."
+            ],
+            [
+              "02",
+              "CI/CD Restrictions",
+              "Automation tokens utilized in continuous integration environments do not support this command yet."
+            ],
+            [
+              "03",
+              "Time Window Limits",
+              "Custom lookbacks support up to 7 days historically in maximum windows of 1 day per query."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Implementation Steps",
+          "title": "Adopting the log query workflow in local development",
+          "body": "How developers can integrate the new terminal capability into their existing diagnostic routine.",
+          "steps": [
+            [
+              "1",
+              "Update CLI Version",
+              "Ensure your local development environment is running Shopify CLI version 5.2 or later."
+            ],
+            [
+              "2",
+              "Execute Query Command",
+              "Run shopify app logs inside your app directory or target it using your specific client identifier."
+            ],
+            [
+              "3",
+              "Filter and Parse",
+              "Apply type flags and JSON output formatting to pipe log data into local scripts or agents."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Summary",
+          "title": "Streamlining terminal-based app diagnostics",
+          "subtitle": "Evaluate whether historical terminal queries reduce your reliance on browser dashboards during local debugging.",
+          "body": "No application code changes are required to start leveraging these diagnostic CLI capabilities.",
+          "source": "Shopify Developer Changelog"
+        }
+      ],
+      "art_direction": "journal",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-6",
+      "creative_profile": {
+        "typography": "journal",
+        "motif": "arches",
+        "compositions": [
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles"
+        ],
+        "edition": 248,
+        "layout_family": "editorial",
+        "palette_family": "graphite-amber"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 63,
+  "source_published_at": "2026-12-02T22:00:00+00:00"
+}
