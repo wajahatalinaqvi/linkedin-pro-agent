@@ -1,0 +1,186 @@
+{
+  "id": "auto-2026-12-04-bedfe1fef8ea",
+  "status": "ready",
+  "topic": "Shop update webhooks now include market-driven shipping status",
+  "category": "Events & webhooks / Functions",
+  "format": "document",
+  "caption": "Shop update webhooks now natively include market-driven shipping status data in version 12.02 payloads.\n\nFor full-stack developers and Shopify app engineers, this update removes the need to poll the GraphQL Admin API when handling multi-region storefront logistics. Applications built with React, Next.js, or custom backend synchronization can now react directly to regional shipping rule adjustments as they happen.\n\nTwo technical details stand out. First, payload enrichment brings localized shipping status details directly into standard `shop/update` events. Second, automated workflow builders and AI agents tracking store configurations gain immediate access to these granular regional fulfillment dynamics without extra API round trips.\n\nThe main caveat involves payload parsing. Your webhook processing pipelines, including serverless endpoints and Next.js API routes, must properly handle the expanded schema properties to avoid unexpected schema-validation or parsing errors.\n\nUltimately, this change streamlines multi-region architecture synchronization by shifting regional shipping visibility from reactive polling to event-driven ingestion.",
+  "source_url": "https://shopify.dev/changelog/shop-update-webhooks-now-include-market-driven-shipping-status",
+  "sources": [
+    "https://shopify.dev/changelog/shop-update-webhooks-now-include-market-driven-shipping-status"
+  ],
+  "created_at": "2026-12-04T06:43:03.160877+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-04-bedfe1fef8ea.json",
+  "editorial_review": {
+    "hook_options": [
+      "Shop webhooks now include market-driven shipping status",
+      "Handle multi-region shipping updates without GraphQL polling",
+      "Update webhook parsers for Shopify version 12.02 payloads"
+    ],
+    "voice_angle": "frontend_impact",
+    "selected_hook": "Shop webhooks now include market-driven shipping status",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 62,
+    "visual_treatments": [
+      "insight_list"
+    ]
+  },
+  "document": {
+    "title": "Shop update webhooks now include market-driven shipping status",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Shop update webhooks now include market-driven shipping status",
+      "theme": "developer",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Events & Webhooks",
+          "title": "Shop webhooks now include market-driven shipping status",
+          "subtitle": "Platform version 12.02 expands shop update payloads with localized shipping data for multi-region architectures.",
+          "source": "Shopify Developer Changelog"
+        },
+        {
+          "type": "insight_list",
+          "eyebrow": "Payload Enrichment",
+          "visual_intent": "editorial_insights",
+          "title": "Native delivery of regional shipping data",
+          "features": [
+            [
+              1,
+              "Expanded Payloads",
+              "The shop update webhook data structure now natively transmits shipping status details influenced by specific Shopify Markets configurations."
+            ],
+            [
+              2,
+              "Direct Ingestion",
+              "Applications ingest regional shipping rules and status shifts directly from standard webhook events rather than building custom polling layers."
+            ],
+            [
+              3,
+              "Platform Version",
+              "This webhook enrichment is officially released under version 12.02 within the events and webhooks function category."
+            ]
+          ],
+          "cards": [
+            [
+              1,
+              "Expanded Payloads",
+              "The shop update webhook data structure now natively transmits shipping status details influenced by specific Shopify Markets configurations."
+            ],
+            [
+              2,
+              "Direct Ingestion",
+              "Applications ingest regional shipping rules and status shifts directly from standard webhook events rather than building custom polling layers."
+            ],
+            [
+              3,
+              "Platform Version",
+              "This webhook enrichment is officially released under version 12.02 within the events and webhooks function category."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Workflow Shift",
+          "title": "Transitioning from polling to event-driven sync",
+          "left": {
+            "label": "Legacy Approach",
+            "title": "GraphQL Polling",
+            "items": [
+              "Periodic queries to GraphQL Admin API",
+              "Higher latency for multi-region updates",
+              "Extra API call overhead on servers"
+            ]
+          },
+          "right": {
+            "label": "Current Approach",
+            "title": "Webhook Ingestion",
+            "items": [
+              "Instant payload delivery via shop update",
+              "Direct reaction to market shipping rules",
+              "Streamlined multi-region synchronization"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Developer Impact",
+          "title": "Practical changes for engineering workflows",
+          "features": [
+            [
+              1,
+              "Next.js API Routes",
+              "Update backend ingestion handlers and TypeScript types to process the new shipping status properties safely."
+            ],
+            [
+              2,
+              "Localized Logistics",
+              "Synchronize multi-region storefront logic seamlessly using incoming webhook events instead of scheduled background jobs."
+            ],
+            [
+              3,
+              "AI Agent Context",
+              "Provide automated workflow builders and AI agents with granular regional fulfillment dynamics straight from standard events."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Integration Steps",
+          "title": "Adapting ingestion pipelines for version 12.02",
+          "steps": [
+            [
+              1,
+              "Inspect Payloads",
+              "Review incoming shop update webhook payloads to identify the newly introduced market-driven shipping status properties."
+            ],
+            [
+              2,
+              "Update Parsers",
+              "Modify serverless endpoints and Next.js route handlers to correctly parse and type the expanded data structure."
+            ],
+            [
+              3,
+              "Remove Polling",
+              "Refactor backend synchronization logic to rely on event-driven ingestion rather than manual GraphQL Admin API polling."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Engineering Takeaway",
+          "title": "Streamlining multi-region event handling",
+          "subtitle": "Proper schema validation prevents parsing errors when consuming expanded shop update payloads in version 12.02.",
+          "source": "Shopify Developer Changelog"
+        }
+      ],
+      "art_direction": "editorial",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-4",
+      "creative_profile": {
+        "typography": "literary",
+        "motif": "rules",
+        "compositions": [
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles",
+          "spotlight"
+        ],
+        "edition": 868,
+        "layout_family": "asymmetric",
+        "palette_family": "violet-ink"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 62,
+  "source_published_at": "2026-12-02T17:00:00+00:00"
+}
