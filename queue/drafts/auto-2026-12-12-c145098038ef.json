@@ -1,0 +1,191 @@
+{
+  "id": "auto-2026-12-12-c145098038ef",
+  "status": "ready",
+  "topic": "Write-off order balances with the GraphQL Admin API and Customer Account API",
+  "category": "Shopify App Development",
+  "format": "document",
+  "caption": "Native API support for writing off outstanding balances means apps can now programmatically waive uncollectible amounts.\n\nPreviously, handling these adjustments required recording simulated payments or falling back to generic sale types. Starting with API version 2027-01, developers building accounting, ERP, or custom storefront integrations can manage order write-offs natively using GraphQL.\n\nTo adopt this capability, update your ingestion pipelines to handle the `write_order_write_offs` access scope and ensure your ERP sync maps financial write-offs explicitly instead of letting them bubble up as `UnknownSale` entries. Next.js storefronts can now query the Customer Account API to display accurate balances to buyers.\n\nOne important caveat is that merchants have long performed manual write-offs in the admin UI. Existing historical orders may already contain waived balances, so legacy fallback logic remains a risk until pipelines are fully updated.\n\nAre you updating your ERP ingestion logic for 2027-01?",
+  "source_url": "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api",
+  "sources": [
+    "https://shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api"
+  ],
+  "created_at": "2026-12-11T22:43:55.165369+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-12-c145098038ef.json",
+  "editorial_review": {
+    "hook_options": [
+      "Programmatically Waive Uncollectible Balances",
+      "Stop Managing Order Write-Offs With Simulated Payments",
+      "Handling Historical Order Write-Offs Safely in GraphQL"
+    ],
+    "voice_angle": "developer_consequence",
+    "selected_hook": "Programmatically Waive Uncollectible Balances",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 63,
+    "visual_treatments": [
+      "insight_list"
+    ]
+  },
+  "document": {
+    "title": "Write-off order balances with the GraphQL Admin API and Customer Account API",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Write-off order balances with the GraphQL Admin API and Customer Account API",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Shopify GraphQL API",
+          "title": "Programmatically Waive Uncollectible Balances",
+          "subtitle": "Native GraphQL mutations eliminate simulated payment workarounds for order write-offs.",
+          "body": "Starting in API version 2027-01, developers can manage and read order write-offs directly without complex workarounds."
+        },
+        {
+          "type": "insight_list",
+          "eyebrow": "Core Capabilities",
+          "title": "New Mutations and Customer Visibility",
+          "subtitle": "Direct API support for financial adjustments",
+          "visual_intent": "editorial_insights",
+          "features": [
+            [
+              1,
+              "Admin Mutations",
+              "Use orderCreateWriteOff and orderReverseWriteOffs to programmatically manage unpaid balances."
+            ],
+            [
+              2,
+              "Customer Account API",
+              "Expose the total written-off amount on an order so buyers can view accurate balances."
+            ],
+            [
+              3,
+              "Event Subscriptions",
+              "Subscribe to write-off changes using Webhooks and Events to keep external systems updated."
+            ]
+          ],
+          "cards": [
+            [
+              1,
+              "Admin Mutations",
+              "Use orderCreateWriteOff and orderReverseWriteOffs to programmatically manage unpaid balances."
+            ],
+            [
+              2,
+              "Customer Account API",
+              "Expose the total written-off amount on an order so buyers can view accurate balances."
+            ],
+            [
+              3,
+              "Event Subscriptions",
+              "Subscribe to write-off changes using Webhooks and Events to keep external systems updated."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Access Control",
+          "title": "Granular Scopes for Financial Data",
+          "subtitle": "Separating read and write permissions for security",
+          "left": {
+            "label": "Reading Data",
+            "title": "Read Orders Scope",
+            "items": [
+              "Requires the read_orders access scope",
+              "Query write-offs directly on orders",
+              "Safe for reporting and analytics apps"
+            ]
+          },
+          "right": {
+            "label": "Modifying Data",
+            "title": "Write Write-offs Scope",
+            "items": [
+              "Requires write_order_write_offs scope",
+              "Required to create write-offs",
+              "Required to reverse existing write-offs"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "App Tooling",
+          "title": "ERP and Accounting Reconciliations",
+          "subtitle": "Mapping financial records correctly",
+          "features": [
+            [
+              1,
+              "Sales Agreements",
+              "Update ingestion logic to record WriteOffSale entries accurately in order sales agreements."
+            ],
+            [
+              2,
+              "Avoid Unknown Types",
+              "Prevent write-offs from surfacing generically as UnknownSale with an UNKNOWN line type."
+            ],
+            [
+              3,
+              "Next.js Integration",
+              "Render remaining balances accurately on custom storefronts factoring in waived amounts."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Version Support",
+          "title": "Availability and Historical Data",
+          "subtitle": "Planning for version 2027-01 adoption",
+          "steps": [
+            [
+              1,
+              "API Version 2027-01",
+              "Native write-off mutations and fields become officially available starting with this version."
+            ],
+            [
+              2,
+              "Manual History",
+              "Merchants already performed write-offs manually in the Shopify admin interface previously."
+            ],
+            [
+              3,
+              "Legacy Fallbacks",
+              "Applications reading historical orders may encounter existing write-offs in the wild."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Architectural Takeaway",
+          "title": "Updating Financial Pipelines",
+          "subtitle": "Cleanly map financial write-offs instead of relying on anomaly fallbacks.",
+          "body": "Adopting the 2027-01 schema ensures your accounting integrations handle uncollectible balances reliably.",
+          "source": "shopify.dev/changelog/write-offs-in-the-graphql-admin-and-customer-api"
+        }
+      ],
+      "art_direction": "neon",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-8",
+      "creative_profile": {
+        "typography": "poster",
+        "motif": "rays",
+        "compositions": [
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles"
+        ],
+        "edition": 502,
+        "layout_family": "technical",
+        "palette_family": "forest-cream"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 63,
+  "source_published_at": "2026-12-11T17:00:00+00:00"
+}
