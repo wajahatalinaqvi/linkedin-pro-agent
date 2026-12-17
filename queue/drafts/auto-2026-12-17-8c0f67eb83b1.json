@@ -1,0 +1,186 @@
+{
+  "id": "auto-2026-12-17-8c0f67eb83b1",
+  "status": "ready",
+  "topic": "REST Admin API draft order create, update and complete now redact protected customer data",
+  "category": "Shopify API Update",
+  "format": "document",
+  "caption": "Shopify draft order mutation responses now redact protected customer data if unapproved.\n\nShopify has updated the REST Admin API draft order endpoints for create, update, and complete actions to enforce protected customer data rules across all versions. If an app lacks approval for specific fields, those properties are omitted from the API response payload rather than causing an error.\n\nThis behavior matches existing GET draft order endpoints and the GraphQL Admin API. For React and Next.js applications, frontend code or server actions that rely on echoed customer PII from mutation responses will encounter undefined values. AI agents parsing draft order tool calls must also account for missing protected fields in write responses.\n\nWhile write requests still succeed without throwing errors, apps requiring customer data access must apply for the matching permissions through Shopify. How do you handle UI state updates when API payloads silently drop unapproved customer fields?",
+  "source_url": "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data",
+  "sources": [
+    "https://shopify.dev/changelog/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data"
+  ],
+  "created_at": "2026-12-17T12:10:28.175945+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-17-8c0f67eb83b1.json",
+  "editorial_review": {
+    "hook_options": [
+      "Draft order responses now redact protected customer data",
+      "Shopify draft order mutations drop unapproved customer fields",
+      "Protected customer data redaction hits draft order endpoints"
+    ],
+    "voice_angle": "engineering_tradeoff",
+    "selected_hook": "Draft order responses now redact protected customer data",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 61,
+    "visual_treatments": [
+      "insight_list"
+    ]
+  },
+  "document": {
+    "title": "REST Admin API draft order create, update and complete now redact protected customer data",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "REST Admin API draft order create, update and complete now redact protected customer data",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Shopify API Update",
+          "title": "Draft order responses now redact protected customer data",
+          "subtitle": "REST Admin API create, update, and complete endpoints enforce data rules across all versions.",
+          "source": "Shopify Developer Changelog"
+        },
+        {
+          "type": "insight_list",
+          "eyebrow": "Affected Endpoints",
+          "title": "Draft order mutations updated",
+          "visual_intent": "editorial_insights",
+          "features": [
+            [
+              1,
+              "Create Endpoint",
+              "POST /admin/api/{version}/draft_orders.json now redacts protected fields in responses for unapproved apps."
+            ],
+            [
+              2,
+              "Update Endpoint",
+              "PUT /admin/api/{version}/draft_orders/{id.json} omits unapproved customer and address data from payloads."
+            ],
+            [
+              3,
+              "Complete Action",
+              "PUT /admin/api/{version}/draft_orders/{id}/complete.json aligns mutation behavior with existing GET requests."
+            ]
+          ],
+          "cards": [
+            [
+              1,
+              "Create Endpoint",
+              "POST /admin/api/{version}/draft_orders.json now redacts protected fields in responses for unapproved apps."
+            ],
+            [
+              2,
+              "Update Endpoint",
+              "PUT /admin/api/{version}/draft_orders/{id.json} omits unapproved customer and address data from payloads."
+            ],
+            [
+              3,
+              "Complete Action",
+              "PUT /admin/api/{version}/draft_orders/{id}/complete.json aligns mutation behavior with existing GET requests."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Data Handling",
+          "title": "Request success versus response payloads",
+          "left": {
+            "label": "Write Operations",
+            "title": "Submitting Data",
+            "items": [
+              "Requests behave as before",
+              "Developers can still submit fields",
+              "Calls do not fail or throw errors"
+            ]
+          },
+          "right": {
+            "label": "Response Payload",
+            "title": "Omitted Fields",
+            "items": [
+              "Protected customer data dropped",
+              "Email and address fields omitted",
+              "Requires approved data access"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Redacted Properties",
+          "title": "Specific fields subject to redaction",
+          "features": [
+            [
+              1,
+              "Draft Order Fields",
+              "Top-level properties including email, shipping address, and billing address are removed if unapproved."
+            ],
+            [
+              2,
+              "Customer Object",
+              "Nested customer fields such as first name, last name, phone, and default address are redacted."
+            ],
+            [
+              3,
+              "Custom Apps",
+              "Data visibility for custom apps managed within a store admin depends on configured customer data levels."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Developer Impact",
+          "title": "Frontend state and automation adjustments",
+          "steps": [
+            [
+              1,
+              "React and Next.js State",
+              "Frontend code expecting echoed customer PII from mutation responses will encounter undefined values."
+            ],
+            [
+              2,
+              "AI Tooling and Agents",
+              "Automation scripts parsing confirmation details from write responses will receive redacted data."
+            ],
+            [
+              3,
+              "Required Approvals",
+              "Apps needing these fields in responses must apply for matching protected customer data access."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Action Required",
+          "title": "Review your data access permissions",
+          "subtitle": "Apps already approved for protected customer data will experience no changes to their API responses.",
+          "source": "Shopify Developer Changelog"
+        }
+      ],
+      "art_direction": "swiss",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-8",
+      "creative_profile": {
+        "typography": "grotesk",
+        "motif": "blocks",
+        "compositions": [
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles"
+        ],
+        "edition": 737,
+        "layout_family": "typography",
+        "palette_family": "terracotta-sand"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 61,
+  "source_published_at": "2026-12-16T17:00:00+00:00"
+}
