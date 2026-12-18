@@ -1,0 +1,166 @@
+{
+  "id": "auto-2026-12-18-c9857b2e3eac",
+  "status": "ready",
+  "topic": "Important security updates released for Shopify’s official app packages",
+  "category": "Security Updates",
+  "format": "document",
+  "caption": "Shopify released crucial security updates for official app packages across JavaScript, Ruby, PHP, and Python to patch multiple vulnerabilities.\n\nFor React and Next.js ecosystem developers maintaining Shopify apps, these patches require immediate attention. Specifically, applications using Remix or React Router must bump dependencies to address improper output encoding in error boundary helpers.\n\nKey technical updates involve `@shopify/shopify-api` v15.1.5 patching app proxy signature validation and REST resource ID encoding. Meanwhile, Ruby, PHP, and Python packages received matching vulnerability fixes for request verification and session handling.\n\nA notable caveat is that the advisory summary only provides high-level GHSA identifiers. Engineers must review individual GitHub Security Advisories and the App Security Hub for exact affected version ranges.\n\nUpgrading immediately prevents proxy validation bypasses and signature spoofing risks across multi-language backend architectures.",
+  "source_url": "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages",
+  "sources": [
+    "https://shopify.dev/changelog/important-security-updates-released-for-shopify-s-official-app-packages"
+  ],
+  "created_at": "2026-12-18T11:50:15.173853+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-18-c9857b2e3eac.json",
+  "editorial_review": {
+    "hook_options": [
+      "Shopify Patches Multiple App Package Vulnerabilities",
+      "Critical security updates released for official Shopify app packages",
+      "Upgrade Shopify packages to fix proxy and signature validation flaws"
+    ],
+    "voice_angle": "engineering_tradeoff",
+    "selected_hook": "Shopify Patches Multiple App Package Vulnerabilities",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 80,
+    "visual_treatments": []
+  },
+  "document": {
+    "title": "Important security updates released for Shopify’s official app packages",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Important security updates released for Shopify’s official app packages",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Security Advisory",
+          "title": "Shopify Patches Multiple App Package Vulnerabilities",
+          "subtitle": "Critical fixes released across JavaScript, Ruby, PHP, and Python app packages.",
+          "source": "Shopify Changelog"
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "JavaScript Updates",
+          "title": "Core API and Framework Patches",
+          "features": [
+            [
+              "1",
+              "API Package",
+              "@shopify/shopify-api v15.1.5 fixes proxy signature validation and REST resource ID encoding issues."
+            ],
+            [
+              "2",
+              "Remix Apps",
+              "Bump @shopify/shopify-app-remix to v6.0.9 to resolve output encoding flaws in error boundary helpers."
+            ],
+            [
+              "3",
+              "React Router",
+              "Upgrade @shopify/shopify-app-react-router to v4.0.7 to patch rendering and encoding vulnerabilities."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Ecosystem Impact",
+          "title": "Cross-Language Security Fixes",
+          "left": {
+            "label": "JavaScript & Python",
+            "title": "Node and Python Fixes",
+            "items": [
+              "App proxy signature checks",
+              "REST resource ID encoding",
+              "CORS preflight verification"
+            ]
+          },
+          "right": {
+            "label": "Ruby & PHP",
+            "title": "Ruby and PHP Advisories",
+            "items": [
+              "Session token and webhook validation",
+              "Active session isolation fixes",
+              "App proxy request verification"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Action Required",
+          "title": "Immediate Upgrades Mandated",
+          "features": [
+            [
+              "1",
+              "Upgrade Packages",
+              "Developers must update all official Shopify app packages to patched versions as soon as possible."
+            ],
+            [
+              "2",
+              "Check Advisories",
+              "Review individual GitHub Security Advisories for complete affected version ranges and remediation details."
+            ],
+            [
+              "3",
+              "Verify Logic",
+              "Test request verification and proxy signature logic post-upgrade to ensure expected behavior."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Remediation Flow",
+          "title": "Steps for Secure App Maintenance",
+          "steps": [
+            [
+              "1",
+              "Identify Packages",
+              "Audit dependencies across JavaScript, Ruby, PHP, and Python for vulnerable official package versions."
+            ],
+            [
+              "2",
+              "Apply Patches",
+              "Update packages like shopify_api in Ruby or shopify-app-python to latest secure releases."
+            ],
+            [
+              "3",
+              "Cross-Reference Hub",
+              "Verify current security requirements and upcoming deadlines via the official App Security Hub."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Next Steps",
+          "title": "Review Advisories and Upgrade Today",
+          "subtitle": "Check the official GitHub Security Advisories for detailed remediation paths.",
+          "source": "shopify.dev/changelog"
+        }
+      ],
+      "art_direction": "collage",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-8",
+      "creative_profile": {
+        "typography": "humanist",
+        "motif": "cutouts",
+        "compositions": [
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic",
+          "tiles"
+        ],
+        "edition": 278,
+        "layout_family": "editorial",
+        "palette_family": "graphite-amber"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 80,
+  "source_published_at": "2026-12-17T22:20:00+00:00"
+}
