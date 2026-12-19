@@ -1,0 +1,170 @@
+{
+  "id": "auto-2026-12-19-913455951850",
+  "status": "ready",
+  "topic": "Read and set channel mapping rules with the GraphQL Admin API",
+  "category": "Shopify Development",
+  "format": "document",
+  "caption": "Managing sales channel product mappings programmatically eliminates manual configuration overhead for complex merchant catalogs.\n\nThe GraphQL Admin API version 2027-01 introduces dedicated types for reading channel listing schemas and updating data attribute mappings directly. Developers can query channel schemas using the `hasListingSchema` filter and apply transactional updates with the `channelMappingRulesUpdate` mutation.\n\nA key implementation detail involves concurrency protection. Passing the `compareDigest` value from your read operation prevents accidental overwrites when channel rules change concurrently. If the digest mismatches, the mutation rejects the payload to preserve merchant modifications.\n\nA primary caveat is scope isolation. Non-channel apps require `read_all_channels` or `write_all_channels` scopes, otherwise queries return `CHANNEL_NOT_FOUND` and metafield sources return explicit access errors.\n\nFor Shopify app developers building multi-channel sync engines, automating these mappings directly within app installation workflows removes manual setup friction.\n\n#ShopifyDev #GraphQL",
+  "source_url": "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api",
+  "sources": [
+    "https://shopify.dev/changelog/read-and-set-channel-mapping-rules-with-the-graphql-admin-api"
+  ],
+  "created_at": "2026-12-19T11:17:41.621381+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-19-913455951850.json",
+  "editorial_review": {
+    "hook_options": [
+      "Programmatically manage sales channel product mapping rules",
+      "Automate channel data mappings with GraphQL Admin API",
+      "Handle concurrency and mapping rules in Shopify APIs"
+    ],
+    "voice_angle": "developer_consequence",
+    "selected_hook": "Programmatically manage sales channel product mapping rules",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 64,
+    "visual_treatments": [
+      "insight_list"
+    ]
+  },
+  "document": {
+    "title": "Read and set channel mapping rules with the GraphQL Admin API",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "Read and set channel mapping rules with the GraphQL Admin API",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "GraphQL Admin API 2027-01",
+          "title": "Programmatically manage sales channel product mapping rules",
+          "subtitle": "A technical breakdown of schema introspection, transactional updates, and concurrency safeguards in Shopify API 2027-01.",
+          "body": "Explore how developers can automate sales channel mappings using the GraphQL Admin API."
+        },
+        {
+          "type": "insight_list",
+          "eyebrow": "Core Capabilities",
+          "title": "Schema Introspection and Mapping Controls",
+          "visual_intent": "editorial_insights",
+          "cards": [
+            [
+              "1",
+              "Listing Schema Introspection",
+              "The Channel.listingSchema field returns attributes accepted by a sales channel organized into distinct attribute groups."
+            ],
+            [
+              "2",
+              "Effective Source Resolution",
+              "Responses expose mappingRule, inheritedSource, and effectiveSource to verify exactly how product data maps."
+            ],
+            [
+              "3",
+              "Targeted Channel Filtering",
+              "Query channels efficiently using the hasListingSchema filter to avoid fetching unnecessary schemas."
+            ]
+          ]
+        },
+        {
+          "type": "before_after",
+          "eyebrow": "Access Control",
+          "title": "Permissions for Channel and Non-Channel Apps",
+          "left": {
+            "label": "Channel Apps",
+            "title": "Managing Own Channels",
+            "items": [
+              "Requires read_products scope to read listingSchema",
+              "Requires write_products scope to modify mapping rules",
+              "Staff members need Manage products permission"
+            ]
+          },
+          "right": {
+            "label": "Cross-Channel Apps",
+            "title": "Managing Other Channels",
+            "items": [
+              "Requires read_all_channels or write_all_channels",
+              "Queries return CHANNEL_NOT_FOUND without proper scopes",
+              "Mutations return ACCESS_DENIED for unauthorized channels"
+            ]
+          }
+        },
+        {
+          "type": "cards",
+          "eyebrow": "Mutation Mechanics",
+          "title": "Transactional Updates and Limits",
+          "cards": [
+            [
+              "1",
+              "All-or-Nothing Transactions",
+              "The channelMappingRulesUpdate mutation executes atomically for up to 100 entries per set and delete list."
+            ],
+            [
+              "2",
+              "Strict Input Validation",
+              "Exceeding 100 entries triggers a top-level MAX_INPUT_SIZE_EXCEEDED error with zero database saves."
+            ],
+            [
+              "3",
+              "Standard Data Sources",
+              "Map standard Shopify fields via ChannelMappingField enums or target custom metafield identifiers."
+            ]
+          ]
+        },
+        {
+          "type": "timeline",
+          "eyebrow": "Concurrency Control",
+          "title": "Handling Stale Objects and Digests",
+          "events": [
+            [
+              "1",
+              "Read and Capture Digest",
+              "Retrieve the compareDigest value from the initial schema read operation alongside existing mapping rules."
+            ],
+            [
+              "2",
+              "Submit with Digest",
+              "Pass the compareDigest during updates to prevent accidental overwrites of recent merchant modifications."
+            ],
+            [
+              "3",
+              "Handle Stale Responses",
+              "API returns STALE_OBJECT if rules changed, or INVALID_COMPARE_DIGEST if the rule was deleted."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Technical Takeaway",
+          "title": "Automating Multi-Channel Sync Workflows",
+          "subtitle": "Ensure proper access scopes and concurrency checks when integrating catalog mapping rules.",
+          "body": "Building reliable sync engines requires handling compareDigest rejections gracefully and validating metafield permissions ahead of execution.",
+          "source": "shopify.dev/changelog"
+        }
+      ],
+      "art_direction": "blueprint",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-7",
+      "creative_profile": {
+        "typography": "technical",
+        "motif": "diagram",
+        "compositions": [
+          "rail",
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic"
+        ],
+        "edition": 360,
+        "layout_family": "asymmetric",
+        "palette_family": "forest-cream"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 64,
+  "source_published_at": "2026-12-17T17:00:00+00:00"
+}
