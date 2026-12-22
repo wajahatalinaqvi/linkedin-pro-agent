@@ -1,0 +1,165 @@
+{
+  "id": "auto-2026-12-22-c94925258b37",
+  "status": "ready",
+  "topic": "App security updates: Update your Shopify app packages",
+  "category": "Platform Security & Compliance",
+  "format": "document",
+  "caption": "Shopify's latest security enforcement introduces critical package patches and strict data masking rules with tight early 2027 deadlines.\n\nShopify merchants utilizing custom or public integrations face immediate operational adjustments as enforcement dates roll out through January and February 2027. Developers must audit dependency trees, migrate token architectures, and update payload handling to maintain platform access.\n\nKey technical adjustments include patching official app packages across JavaScript, Ruby, PHP, and Python, configuring explicit network access declarations, and preparing REST Admin API fulfillment responses for data masking. Furthermore, order creation endpoints will strictly require the write_customers scope for editing existing customer records.\n\nAn important caveat involves organization-wide blocking for external custom apps, where a single non-compliant app configuration halts new installations across the entire organization. Maintaining a clean deployment pipeline requires using the Filter by Alert view in the Dev Dashboard.\n\nAuditing token configurations and access scopes early helps prevent unexpected runtime failures during strict platform enforcement windows.",
+  "source_url": "https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages",
+  "sources": [
+    "https://shopify.dev/changelog/app-security-updates-update-your-shopify-app-packages"
+  ],
+  "created_at": "2026-12-22T13:16:38.368784+00:00",
+  "origin_request": "queue/topic_requests/auto-2026-12-22-c94925258b37.json",
+  "editorial_review": {
+    "hook_options": [
+      "Update official Shopify app packages before strict enforcement",
+      "Patch app packages and update scopes before 2027",
+      "Shopify security updates demand immediate package dependency audits"
+    ],
+    "voice_angle": "merchant_decision",
+    "selected_hook": "Update official Shopify app packages before strict enforcement",
+    "quality_gate": "editorial-v1",
+    "human_approval_required": true,
+    "news_selection_score": 75,
+    "visual_treatments": []
+  },
+  "document": {
+    "title": "App security updates: Update your Shopify app packages",
+    "renderer": "v3",
+    "carousel": {
+      "topic": "App security updates: Update your Shopify app packages",
+      "theme": "shopify",
+      "design_version": "studio-v2",
+      "brand": {
+        "name": "WAJAHAT NAQVI",
+        "subtitle": "Shopify · Full-stack · AI"
+      },
+      "slides": [
+        {
+          "type": "cover",
+          "eyebrow": "Shopify Security Updates",
+          "title": "Update official Shopify app packages before strict enforcement",
+          "subtitle": "Critical security patches and data access rules arrive with early 2027 deadlines."
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Vulnerability Patches",
+          "title": "Immediate action required for official packages",
+          "features": [
+            [
+              1,
+              "Cross-Language Fixes",
+              "Official security patches apply to official Shopify app packages across JavaScript, Ruby, PHP, and Python."
+            ],
+            [
+              2,
+              "Token Architecture",
+              "Public apps using non-expiring offline tokens face delisting or installation blocks starting January 1, 2027."
+            ],
+            [
+              3,
+              "Network Declarations",
+              "External custom apps must declare network access explicitly and utilize IP allowlists to avoid organization-wide blocks."
+            ]
+          ]
+        },
+        {
+          "type": "comparison",
+          "eyebrow": "Data Access Changes",
+          "title": "API payload modifications and scope requirements",
+          "left": {
+            "label": "REST Fulfillment Data",
+            "title": "Data Masking",
+            "items": [
+              "Customer names and emails masked",
+              "Phone numbers and addresses hidden",
+              "Explicit data approval required"
+            ]
+          },
+          "right": {
+            "label": "Order Creation",
+            "title": "Scope Updates",
+            "items": [
+              "Required write_customers scope",
+              "Affects GraphQL orderCreate mutation",
+              "Applies to REST POST /orders.json"
+            ]
+          }
+        },
+        {
+          "type": "feature_grid",
+          "eyebrow": "Dashboard & Auditing",
+          "title": "Managing compliance across app portfolios",
+          "features": [
+            [
+              1,
+              "Partner Health Dashboard",
+              "Centralized view for identity verification required to maintain Good standing for collaborator requests."
+            ],
+            [
+              2,
+              "Custom App Pausing",
+              "Merchant custom apps with zero activity for 180 days automatically pause API access until manual reactivation."
+            ],
+            [
+              3,
+              "Filter by Alert",
+              "Developers should use the Apps page filter view to audit which integrations require manual intervention."
+            ]
+          ]
+        },
+        {
+          "type": "workflow",
+          "eyebrow": "Enforcement Timeline",
+          "title": "Key deadlines for public and custom integrations",
+          "steps": [
+            [
+              1,
+              "January 1, 2027",
+              "Public app token rules, network access requirements, and partner health standing checks take effect."
+            ],
+            [
+              2,
+              "January 19, 2027",
+              "REST Admin API fulfillment responses begin masking protected customer data fields automatically."
+            ],
+            [
+              3,
+              "February 1, 2027",
+              "Order creation endpoints strictly enforce write_customers access scopes for editing existing records."
+            ]
+          ]
+        },
+        {
+          "type": "closing",
+          "eyebrow": "Technical Takeaway",
+          "title": "Audit dependencies and scopes before deadlines",
+          "subtitle": "Proactive package updates and scope audits prevent unexpected deployment failures.",
+          "source": "Shopify Developer Changelog"
+        }
+      ],
+      "art_direction": "gradient",
+      "storyboard": "original-sequence",
+      "storyboard_treatment": "treatment-8",
+      "creative_profile": {
+        "typography": "contrast",
+        "motif": "orbs",
+        "compositions": [
+          "rail",
+          "mosaic",
+          "tiles",
+          "spotlight",
+          "rail",
+          "mosaic"
+        ],
+        "edition": 380,
+        "layout_family": "technical",
+        "palette_family": "terracotta-sand"
+      }
+    }
+  },
+  "origin": "automatic",
+  "priority_score": 75,
+  "source_published_at": "2026-12-21T18:00:00+00:00"
+}
